@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>jsDOM - Temperature Converter</title>
+</head>
+
+<body>
+  <h3>Temperature Converter <span id="celcius">30</span> Celcius</h3>
+  <div>
+    getElementById
+    <ul>
+      <li id="fahrenheit">
+        Fahrenheit: -
+      </li>
+      <li id="kelvin">
+        Kelvin: -
+      </li>
+      <li id="reamur">
+        Reamur: -
+      </li>
+    </ul>
+  </div>
+
+  <div>
+    getElementByTagName
+    <ul>
+      <p>
+        Fahrenheit: -
+      </p>
+      <p>
+        Kelvin: -
+      </p>
+      <p>
+        Reamur: -
+      </p>
+    </ul>
+  </div>
+
+  <div>
+    querySelector
+    <ul>
+      <li class="celcius">30 Celcius</li>
+      <li class="fahrenheit">
+        Fahrenheit: -
+      </li>
+      <li class="kelvin">
+        Kelvin: -
+      </li>
+      <li class="reamur">
+        Reamur: -
+      </li>
+    </ul>
+  </div>
+
+  <div>
+    querySelectorAll
+    <ul>
+      <li class="celcius">30 Celcius</li>
+      <li class="result">
+        Fahrenheit: -
+      </li>
+      <li class="result">
+        Kelvin: -
+      </li>
+      <li class="result">
+        Reamur: -
+      </li>
+    </ul>
+  </div>
+</body>
+
+<script type="text/javascript">
+  // getElementById
+  const c = document.getElementById("celcius")
+  const f = document.getElementById("fahrenheit")
+  const k = document.getElementById("kelvin")
+  const r = document.getElementById("reamur")
+
+  const cc = parseFloat(c.textContent)
+
+  f.textContent = "Fahrenheit: " + ((cc * 9) / 5 + 32)
+  k.textContent = "Kelvin: " + (cc + 273.15)
+  r.textContent = "Reamur: " + ((cc * 4) / 5)
+
+  // getElementByTagName
+  const c2 = document.getElementsByTagName("span")[0]
+  const all = document.getElementsByTagName("p")
+
+  const cc2 = parseFloat(c2.textContent)
+
+  all[0].textContent = "Fahrenheit: " + ((cc2 * 9) / 5 + 32)
+  all[1].textContent = "Kelvin: " + (cc2 + 273.15)
+  all[2].textContent = "Reamur: " + ((cc2 * 4) / 5)
+
+  // querySelector
+  const c3 = document.querySelector(".celcius")
+  const f3 = document.querySelector(".fahrenheit")
+  const k3 = document.querySelector(".kelvin")
+  const r3 = document.querySelector(".reamur")
+
+  const cc3 = parseFloat(c3.textContent)
+
+  f3.textContent = "Fahrenheit: " + ((cc2 * 9) / 5 + 32)
+  k3.textContent = "Kelvin: " + (cc2 + 273.15)
+  r3.textContent = "Reamur: " + ((cc2 * 4) / 5)
+
+  // querySelectorAll
+  const c4 = document.querySelectorAll("span")[0]
+  const all2 = document.querySelectorAll(".result")
+
+  const cc4 = parseFloat(c4.textContent)
+
+  all2[0].textContent = "Fahrenheit: " + ((cc2 * 9) / 5 + 32)
+  all2[1].textContent = "Kelvin: " + (cc2 + 273.15)
+  all2[2].textContent = "Reamur: " + ((cc2 * 4) / 5)
+</script>
+
+</html>
