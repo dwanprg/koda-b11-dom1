@@ -7,5 +7,5 @@
 ## Tampilan Hasil Convert Suhu
 
 <p align="center">
-  <img src="image/convert.png" alt="Tampilan hasil convert suhu" width="400">
+  <img src="image/convert.png" alt="Tampilan hasil convert suhu" width="250">
 </p>
