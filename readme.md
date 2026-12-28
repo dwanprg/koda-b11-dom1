@@ -1,8 +1,8 @@
 ## MINITASK JS DOM
 
-1. membuat program konversi suhu dengan memanfaatkan DOM Manipulation.
-2. diperbolehkan membuat fungsi / object.
-3. hanya terbatas pada penggunaan selector dan node object.
+1. membuat program konversi suhu.
+2. dengan memanfaatkan event form submit.
+3. tampilkan historikal hasil konversi suhu setelah form di-submit.
 
 ## Tampilan Hasil Convert Suhu
 
