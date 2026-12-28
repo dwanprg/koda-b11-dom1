@@ -5,12 +5,11 @@ form.addEventListener("submit", (event) => {
   event.preventDefault()
 
   //formData
-  const formData = new FormData(form)
-  const input = formData.get("celcius")
+  const input = new FormData(form).get("celcius").trim()
   const cc = parseFloat(input)
 
   //validation
-  if (!input || isNaN(cc) || Number(input) !== cc) {
+  if (isNaN(cc) || Number(input) !== cc) {
     window.alert("please input number!")
     return
   }
