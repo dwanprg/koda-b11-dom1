@@ -1,11 +1,10 @@
-const form = document.getElementById("form");
-const result = document.getElementById
-  ("result");
-form.addEventListener("submit", (event) => {
-  event.preventDefault()
+const form = $("#form");
+const result = $("#result");
+form.on("submit", (e) => {
+  e.preventDefault()
 
   //formData
-  const input = new FormData(form).get("celcius").trim()
+  const input = form.find("[name='celcius']").val().trim()
   const cc = parseFloat(input)
 
   //validation
@@ -15,17 +14,12 @@ form.addEventListener("submit", (event) => {
   }
 
   //process
-  const div = document.createElement("div")
-  div.textContent = "Result :"
-  const c = document.createElement("p");
-  const f = document.createElement("p")
-  const k = document.createElement("p")
-  const r = document.createElement("p")
+  const div = $("<div>").text("Result :")
+  const c = $("<p>").text("Celcius: " + cc)
+  const f = $("<p>").text("Fahrenheit: " + ((cc * 9) / 5 + 32))
+  const k = $("<p>").text("Kelvin: " + (cc + 273.15))
+  const r = $("<p>").text("Reamur: " + ((cc * 4) / 5))
 
-  c.textContent = "Celcius: " + cc
-  f.textContent = "Fahrenheit: " + ((cc * 9) / 5 + 32)
-  k.textContent = "Kelvin: " + (cc + 273.15)
-  r.textContent = "Reamur: " + ((cc * 4) / 5)
   div.append(c, f, k, r)
   result.append(div)
 
