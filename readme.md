@@ -1,8 +1,7 @@
 ## MINITASK JS DOM
 
-1. membuat program konversi suhu.
-2. dengan memanfaatkan event form submit.
-3. tampilkan historikal hasil konversi suhu setelah form di-submit.
+1. membuat program konversi suhu dengan menggunakan jQuery.
+2. tanpa menggunakan property dan method jsDOM.
 
 ## Tampilan Hasil Convert Suhu
 
